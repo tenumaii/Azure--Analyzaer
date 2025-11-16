@@ -1,3 +1,5 @@
+# 🚀 Azure Serverless Sentiment Analyzer
+
 A serverless Python API that analyzes text sentiment (Positive, Neutral, Negative) using:
 
 - Azure Functions  
